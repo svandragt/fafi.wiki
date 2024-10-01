@@ -1,10 +1,4 @@
 Welcome to the fafi wiki!
-
-# Release Checklist
-
-1. Update readme
-2. ?
-    
 # Systemd service
 
 Open a terminal and run `sudo nano /etc/systemd/system/fafi.service`
@@ -58,3 +52,4 @@ journalctl -u fafi2service
 ```
 
 That's it! Your Fafi instance should now be running as a systemd service.
+    
