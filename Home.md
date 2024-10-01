@@ -8,7 +8,7 @@ Welcome to the fafi wiki!
 # Systemd service
 
 Open a terminal and run `sudo nano /etc/systemd/system/fafi.service`
-Edit the service file: Add the following content to the file, adjusting the `ExecStart`, `User`, and `WorkingDirectory` (location of the ini file) fields as necessary:
+Edit the service file: Add the following content to the file, adjusting the `ExecStart`, `User`, and `WorkingDirectory` (location of the `.env` file) fields as necessary:
 
 ```
 [Unit]
